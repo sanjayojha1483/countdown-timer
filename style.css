@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background-image: url(car.jpg)  ;
+    background-size: cover ;
+}
+.overlay{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    color: aqua;
+    background-color: rgba(0,0,0,0.6);
+}
+.title{
+    margin-top: 10px;
+    font-size: 70px;
+    text-align: center;
+}
+.col{
+    display: flex;
+    width: 100%;
+    height: 10px;
+    /* border: 2px solid red; */
+    margin: 0px auto;
+    margin-top: 60px;
+    /* text-align: center; */
+    justify-content: center;
+    font-size: 30px;
+}
+.col div{
+    /* width: 5px; */
+    text-align: center;
+    width: 300px;
+    height: 300px;
+    color: aqua;
+}
+input{
+    height: 50px;
+    width: 60%;;
+    /* display: block; */
+    background-color: rgba(255, 255, 255,0.2);
+    border-color: transparent;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 50px;
+    color: aqua;
+}
